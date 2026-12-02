@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سجاد شکن | SAJAD SHEKAN</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800;900&family=Rajdhani:wght@600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06080c;--card:rgba(14,18,26,.82);--line:rgba(255,255,255,.08);--text:#eef2f6;--mut:#8b97a8;--acc:#ff5a1f;--acc2:#ffb703;--ok:#2ee59d}
+[data-theme="light"]{--bg:#f1f3f7;--card:rgba(255,255,255,.88);--line:rgba(10,20,40,.12);--text:#0e1420;--mut:#5b6678}
+[data-theme="light"] body::before{opacity:.45}
+[data-theme="light"] input,[data-theme="light"] select,[data-theme="light"] .row,[data-theme="light"] .ib,[data-theme="light"] .cp,[data-theme="light"] .chip,[data-theme="light"] .btn.sec{background:rgba(10,20,40,.05)}
+[data-theme="light"] select option{background:#fff}
+.acts{display:flex;gap:8px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Vazirmatn',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;transition:.4s}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:
+ radial-gradient(600px 400px at 85% -5%,color-mix(in srgb,var(--acc) 35%,transparent),transparent 70%),
+ radial-gradient(500px 400px at 0% 100%,color-mix(in srgb,var(--acc2) 22%,transparent),transparent 70%),
+ repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 14px);transition:.5s}
+.wrap{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:22px 16px 40px}
+.hidden{display:none!important}
+.brand{text-align:center;margin:18px 0 22px}
+.brand .tag{font-family:'Rajdhani',sans-serif;letter-spacing:.35em;font-size:.78rem;color:var(--acc2);font-weight:700}
+.brand h1{font-family:'Rajdhani','Vazirmatn',sans-serif;font-size:3rem;line-height:1;font-weight:700;letter-spacing:.04em;margin-top:6px;
+ background:linear-gradient(120deg,#fff 10%,var(--acc) 60%,var(--acc2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.brand p{color:var(--mut);font-size:.85rem;margin-top:8px}
+.card{background:var(--card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:22px;padding:22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+label{display:block;font-size:.78rem;color:var(--mut);font-weight:600;margin-bottom:7px}
+input,select{width:100%;padding:13px 14px;background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;color:var(--text);font:inherit;outline:none;appearance:none;-webkit-appearance:none}
+select option{background:#10151d}
+input:focus,select:focus{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 25%,transparent)}
+.btn{width:100%;padding:14px;border:0;border-radius:13px;font:inherit;font-weight:800;font-size:1rem;cursor:pointer;color:#fff;background:linear-gradient(120deg,var(--acc),var(--acc2));transition:transform .15s,filter .2s;margin-top:14px}
+.btn:active{transform:scale(.97)}.btn:hover{filter:brightness(1.1)}
+.btn.sec{background:rgba(255,255,255,.07);border:1px solid var(--line)}
+.err{color:#ff6b6b;font-size:.82rem;margin-top:10px;text-align:center;min-height:1em}
+.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.bar b{font-weight:800}
+.ib{width:38px;height:38px;border-radius:11px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--text);font-size:1rem;cursor:pointer}
+.sec-t{font-size:.78rem;color:var(--mut);font-weight:700;margin:4px 0 10px;letter-spacing:.04em}
+.games{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:16px}
+.g{position:relative;overflow:hidden;border-radius:16px;padding:14px 12px 12px;min-height:84px;border:1.5px solid var(--line);cursor:pointer;text-align:right;color:#fff;font:inherit;
+ background:linear-gradient(150deg,var(--c1),var(--c2));transition:.25s}
+.g::after{content:attr(data-sym);position:absolute;left:-6px;bottom:-14px;font-family:'Rajdhani',sans-serif;font-weight:700;font-size:3.6rem;opacity:.16;line-height:1;pointer-events:none}
+.g small{display:block;font-size:.68rem;opacity:.8;margin-top:3px;font-family:'Rajdhani',sans-serif;letter-spacing:.12em}
+.g b{font-size:.95rem;font-weight:900;display:block}
+.g.on{border-color:#fff;box-shadow:0 0 0 3px color-mix(in srgb,var(--c1) 55%,transparent),0 10px 26px rgba(0,0,0,.45);transform:translateY(-2px)}
+.g:not(.on){opacity:.62}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:2px}
+.res{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);display:none}.res.show{display:block;animation:up .35s ease}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border-radius:13px;background:rgba(255,255,255,.05);border:1px solid var(--line);margin-bottom:9px}
+.row span{display:block;font-size:.7rem;color:var(--mut)}
+.ip{font-family:'JetBrains Mono',monospace;font-size:1.15rem;direction:ltr;display:inline-block;color:var(--acc2)}
+.cp{padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.08);color:var(--text);font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
+.badge{font-size:.72rem;padding:5px 10px;border-radius:99px;background:color-mix(in srgb,var(--acc) 22%,transparent);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+details{margin-top:18px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03)}
+summary{padding:13px 14px;cursor:pointer;font-weight:700;font-size:.9rem}
+.lib{padding:0 12px 12px}
+.lib h4{font-size:.8rem;margin:12px 0 6px;color:var(--acc2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:'JetBrains Mono',monospace;direction:ltr;font-size:.72rem;padding:5px 8px;border-radius:8px;background:rgba(255,255,255,.06);border:1px solid var(--line);cursor:pointer;color:var(--text)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:5px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid var(--line);margin-bottom:16px}
+.tab{padding:11px 6px;border:0;border-radius:10px;background:transparent;color:var(--mut);font:inherit;font-weight:800;font-size:.88rem;cursor:pointer;transition:.2s}
+.tab.on{color:#fff;background:linear-gradient(120deg,var(--acc),var(--acc2))}
+.srv{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;max-height:340px;overflow-y:auto;padding:2px;margin-bottom:4px}
+.sv{display:flex;flex-direction:column;gap:4px;padding:11px 12px;border-radius:13px;border:1.5px solid var(--line);background:rgba(255,255,255,.05);color:var(--text);font:inherit;cursor:pointer;text-align:right;transition:.2s}
+.sv b{font-size:.86rem;font-weight:800}
+.sv .ipx{font-family:'JetBrains Mono',monospace;direction:ltr;font-size:.74rem;color:var(--acc2);text-align:left}
+.sv .tg{font-size:.66rem;color:var(--mut)}
+.sv.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,transparent);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 22%,transparent)}
+.note{font-size:.76rem;color:var(--mut);line-height:1.7;margin:10px 2px 0}
+.note a{color:var(--acc2)}
+[data-theme="light"] .sv,[data-theme="light"] .tabs{background:rgba(10,20,40,.05)}
+.sup{text-align:center;padding:10px 4px 4px}
+.sup .big{font-size:2.4rem;margin-bottom:6px}
+.sup h3{font-size:1.05rem;font-weight:900}
+.sup p{color:var(--mut);font-size:.82rem;line-height:1.8;margin:6px 0 14px}
+.num{display:block;font-family:'JetBrains Mono',monospace;direction:ltr;font-size:1.5rem;letter-spacing:.06em;color:var(--acc2);padding:14px;border-radius:14px;background:rgba(255,255,255,.05);border:1px dashed var(--line);text-decoration:none}
+a.btn{display:block;text-align:center;text-decoration:none}
+.rb{background:linear-gradient(120deg,#8f3dff,#d6249f)!important}
+.loginsup{text-align:center;margin-top:16px;font-size:.8rem;color:var(--mut)}
+.loginsup a{color:var(--acc2);font-weight:700;text-decoration:none;direction:ltr;display:inline-block}
+[data-theme="light"] .num{background:rgba(10,20,40,.05)}
+.toast{position:fixed;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:50%;transform:translate(-50%,30px);background:var(--ok);color:#04130c;font-weight:800;padding:10px 20px;border-radius:12px;opacity:0;transition:.3s;z-index:9;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <div class="tag">GAMING · DNS</div>
+    <h1 data-i="brand"></h1>
+    <p data-i="tagline"></p>
+  </div>
+
+  <div id="login" class="card">
+    <p style="text-align:center;color:var(--mut);font-size:.88rem;margin-bottom:14px" data-i="loginSubtitle"></p><label for="pw" data-i="passwordLabel"></label>
+    <input id="pw" type="password" placeholder="••••" autocomplete="off">
+    <button class="btn" id="loginBtn" data-i="loginBtn"></button>
+    <div class="err" id="err"></div>
+    <div class="loginsup"><span data-i="supShort"></span> <a href="tel:09367495875">09367495875</a></div>
+  </div>
+
+  <div id="panel" class="card hidden">
+    <div class="bar"><b data-i="panelTitle"></b><div class="acts"><button class="ib" id="themeBtn">🌙</button><button class="ib" id="langBtn">EN</button><button class="ib" id="out" title="Logout">⏻</button></div></div>
+
+    <div class="tabs"><button class="tab on" data-tab="dns" data-i="tabDns"></button><button class="tab" data-tab="cfg" data-i="tabCfg"></button><button class="tab" data-tab="sup" data-i="tabSup"></button></div>
+    <div id="tab-dns">
+    <div class="sec-t" data-i="pickGame"></div>
+    <div class="games" id="games"></div>
+
+    <div class="grid2">
+      <div><label data-i="daysLabel"></label><select id="days"><option>1</option><option>3</option><option selected>7</option><option>15</option><option>30</option><option>60</option><option>90</option></select></div>
+      <div><label data-i="gbLabel"></label><select id="gb"><option value="5">5 GB</option><option value="10">10 GB</option><option value="20" selected>20 GB</option><option value="50">50 GB</option><option value="100">100 GB</option><option value="200">200 GB</option><option value="500">500 GB</option><option value="unlimited" data-io="unlimited"></option></select></div>
+      <div><label data-i="usersLabel"></label><select id="users"><option selected>1</option><option>2</option><option>3</option><option>5</option><option>10</option></select></div>
+      <div><label data-i="countryLabel"></label><select id="country"><option value="iran" data-io="iran"></option><option value="uae" data-io="uae"></option><option value="turkey" data-io="turkey"></option><option value="germany" data-io="germany"></option><option value="france" data-io="france"></option><option value="italy" data-io="italy"></option></select></div>
+    </div>
+
+    <button class="btn" id="gen" data-i="generateBtn"></button><div id="pool" style="text-align:center;font-size:.76rem;color:var(--mut);margin-top:10px"></div>
+
+    <div class="res" id="res">
+      <div style="font-weight:800;margin-bottom:8px" data-i="resultTitle"></div><div class="badges" id="meta"></div>
+      <div style="height:10px"></div>
+      <div class="row"><div><span data-i="primaryDns"></span><b class="ip" id="d1">8.8.8.8</b></div><button class="cp" data-c="d1" data-i="copy"></button></div>
+      <div class="row"><div><span data-i="secondaryDns"></span><b class="ip" id="d2">—</b></div><button class="cp" data-c="d2" data-i="copy"></button></div>
+      <div class="two"><button class="btn" id="all" data-i="copyAll"></button><button class="btn sec" id="re" data-i="regenerate"></button></div>
+    </div>
+
+    <details>
+      <summary>📚 <span data-i="libTitle"></span> (<span id="cnt"></span>)</summary>
+      <div class="lib" id="lib"></div>
+    </details>
+    </div>
+    <div id="tab-cfg" class="hidden">
+      <div class="sec-t" data-i="cfgPick"></div>
+      <div class="srv" id="srv"></div>
+      <div class="two"><button class="btn" id="dl" data-i="dlCfg"></button><button class="btn sec" id="cpcfg" data-i="copyCfg"></button></div>
+      <p class="note"><span data-i="cfgHow"></span> <a href="https://play.google.com/store/apps/details?id=org.amnezia.vpn" target="_blank" rel="noopener">Android</a> · <a href="https://apps.apple.com/app/amnezia-vpn/id1605311531" target="_blank" rel="noopener">iOS</a></p>
+    </div>
+    <div id="tab-sup" class="hidden">
+      <div class="sup">
+        <div class="big">🎧</div>
+        <h3 data-i="supTitle"></h3>
+        <p data-i="supDesc"></p>
+        <a class="num" id="supnum" href="tel:09367495875">09367495875</a>
+        <a class="btn rb" href="https://rubika.ir/SF1390_SF1390" target="_blank" rel="noopener" data-i="supRb"></a>
+        <div class="two"><a class="btn" href="tel:09367495875" data-i="supCall"></a><button class="btn sec" id="supcopy" data-i="supCopy"></button></div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const PASSWORDS=["SF"];
+const PRIMARY="8.8.8.8";
+const RANGES={"iran": ["85.15.1", "37.156.145", "5.202.100", "5.200.200", "217.218.127", "217.218.155", "217.219.72", "217.219.20", "2.188.21", "2.189.1", "2.189.44", "91.99.101", "91.99.96", "5.160.139", "5.160.211", "81.91.144", "91.245.229", "194.225.62", "194.225.152", "185.8.174", "130.185.77", "77.36.128", "91.92.194", "85.133.239", "82.138.65", "37.32.5", "31.24.200"], "uae": ["213.42.20", "195.229.241", "94.200.200", "94.200.240", "94.200.137", "86.96.197", "86.96.241", "91.73.236", "91.72.185", "91.74.90", "91.72.205", "80.227.38", "94.205.48", "94.206.40", "94.206.42", "5.32.55", "5.32.90", "5.32.116", "217.164.255", "87.201.133", "2.50.40", "94.56.88", "185.65.175", "5.195.200"], "turkey": ["78.186.60", "85.105.81", "85.102.10", "85.97.195", "88.250.238", "88.249.41", "88.247.165", "176.235.135", "176.236.126", "213.14.11", "213.153.223", "92.45.23", "195.33.213", "81.8.11", "81.8.106", "46.221.14", "46.221.5", "31.210.69", "31.7.37", "31.7.36", "195.175.39", "212.156.144", "212.174.174", "193.255.137", "194.27.192", "78.186.50", "78.186.173", "85.99.244", "176.53.10", "45.74.158"], "germany": ["46.182.19", "84.200.69", "84.200.70", "5.9.164", "194.150.168", "185.95.218", "91.239.100", "89.233.43", "195.46.39", "85.214.252", "217.237.150", "62.141.32", "62.141.58", "217.160.180", "87.106.220", "213.133.98", "213.133.99", "188.68.32", "188.68.63", "37.120.187", "37.120.188"], "france": ["80.67.169", "51.15.73", "91.121.62", "51.75.96", "5.39.57", "149.202.81", "37.59.122", "94.23.53", "188.165.1", "51.210.90", "87.98.167", "212.27.40", "62.210.16", "193.70.32", "151.80.222", "46.105.55", "178.32.136"], "italy": ["130.255.145", "185.236.104", "193.110.157", "151.11.61", "62.94.0", "212.45.144", "217.12.60", "151.99.125", "185.97.161", "94.177.215", "31.11.130", "85.38.28", "212.216.172", "151.6.0", "80.22.168", "62.211.66"]};
+const TR={
+ fa:{brand:"سجاد شکن",tagline:"دی‌ان‌اس مخصوص کالاف · پابجی · ای‌فوتبال و بازی‌های آنلاین",loginSubtitle:"برای ورود رمز عبور را وارد کنید",passwordLabel:"رمز عبور",loginBtn:"ورود به پنل",panelTitle:"پنل تولید DNS",pickGame:"بازی را انتخاب کن",
+  daysLabel:"مدت (روز)",gbLabel:"حجم (گیگ)",usersLabel:"تعداد کاربر",countryLabel:"کشور",generateBtn:"ساخت DNS",resultTitle:"DNS های تولید شده",
+  primaryDns:"DNS اصلی (ثابت)",secondaryDns:"DNS ثانویه (خصوصی کشور)",copy:"کپی",copyAll:"کپی همه",regenerate:"ساخت مجدد",wrongPass:"رمز عبور اشتباه است!",copied:"کپی شد ✓",generated:"DNS خصوصی کشور ساخته شد",
+  unlimitedPool:"DNS خصوصی نامحدود · بدون سقف",iran:"ایران",uae:"امارات",turkey:"ترکیه",germany:"آلمان",france:"فرانسه",italy:"ایتالیا",days:"روز",users:"کاربر",unlimited:"نامحدود",libTitle:"همهٔ رنج‌های DNS موجود",tabDns:"DNS گیم",tabCfg:"کانفیگ وب‌گردی",cfgPick:"سرور را انتخاب کن",dlCfg:"دانلود کانفیگ",copyCfg:"کپی کانفیگ",cfgHow:"فایل را در اپ Amnezia VPN با گزینهٔ Import وارد کن:",server:"سرور",light:"سبک",heavy:"سنگین",pickFirst:"اول یک سرور انتخاب کن",dlStarted:"دانلود شروع شد ✓",tabSup:"پشتیبانی",supTitle:"ارتباط با پشتیبانی",supDesc:"برای خرید، مشکل در اتصال یا راهنمایی با پشتیبانی تماس بگیر.",supRb:"پیام در روبیکا · @SF1390_SF1390",supCall:"تماس",supCopy:"کپی شماره",supShort:"پشتیبانی:"},
+ en:{brand:"SAJAD SHEKAN",tagline:"Gaming DNS for Call of Duty · PUBG · eFootball & online games",loginSubtitle:"Enter password to access the panel",passwordLabel:"Password",loginBtn:"Login",panelTitle:"DNS Generator Panel",pickGame:"Choose your game",
+  daysLabel:"Duration (Days)",gbLabel:"Data (GB)",usersLabel:"Users",countryLabel:"Country",generateBtn:"Generate DNS",resultTitle:"Generated DNS",
+  primaryDns:"Primary DNS (Fixed)",secondaryDns:"Secondary DNS (Private Country)",copy:"Copy",copyAll:"Copy All",regenerate:"Regenerate",wrongPass:"Incorrect password!",copied:"Copied ✓",generated:"Private country DNS generated",
+  unlimitedPool:"Unlimited private DNS · no cap",iran:"Iran",uae:"UAE",turkey:"Turkey",germany:"Germany",france:"France",italy:"Italy",days:"days",users:"users",unlimited:"Unlimited",libTitle:"All available DNS ranges",tabDns:"Game DNS",tabCfg:"Browsing Config",cfgPick:"Choose a server",dlCfg:"Download config",copyCfg:"Copy config",cfgHow:"Import the file in the Amnezia VPN app:",server:"Server",light:"Light",heavy:"Heavy",pickFirst:"Select a server first",dlStarted:"Download started ✓",tabSup:"Support",supTitle:"Contact Support",supDesc:"Call or message us for purchases, connection problems or help.",supRb:"Message on Rubika · @SF1390_SF1390",supCall:"Call",supCopy:"Copy number",supShort:"Support:"}
+};
+const GAMES=[
+ {id:"cod",n:"Call of Duty",s:"CALL OF DUTY",sym:"CoD",c1:"#ff5a1f",c2:"#7a1d00",a2:"#ffb703"},
+ {id:"pubg",n:"PUBG",s:"BATTLEGROUNDS",sym:"PG",c1:"#f2a900",c2:"#5a3f00",a2:"#ffe08a"},
+ {id:"efb",n:"eFootball",s:"SOCCER",sym:"eF",c1:"#1fa2ff",c2:"#0a2f6b",a2:"#7cf0ff"},
+ {id:"ff",n:"Free Fire",s:"BATTLE ROYALE",sym:"FF",c1:"#ff3d71",c2:"#6b0f2d",a2:"#ffb199"},
+ {id:"fn",n:"Fortnite",s:"BATTLE ROYALE",sym:"FN",c1:"#8a5cff",c2:"#2a1473",a2:"#6ee7ff"},
+ {id:"val",n:"Valorant",s:"TACTICAL FPS",sym:"VAL",c1:"#ff4655",c2:"#3b0b14",a2:"#ffd1d6"},
+ {id:"apex",n:"Apex Legends",s:"HERO SHOOTER",sym:"AP",c1:"#e8412c",c2:"#4a1008",a2:"#ffcf9a"},
+ {id:"cs",n:"Counter-Strike 2",s:"CS2",sym:"CS",c1:"#3ddc97",c2:"#0b4a33",a2:"#c8ff7a"}
+];
+let lang="fa",themeMode="dark",game=GAMES[0],recent={iran:[],uae:[],turkey:[],germany:[],france:[],italy:[]};
+const RECENT_MAX=50;
+const $=id=>document.getElementById(id);
+const t=k=>TR[lang][k]||k;
+function setAccent(g){const r=document.documentElement.style;r.setProperty("--acc",g.c1);r.setProperty("--acc2",g.a2)}
+function toast(m){const e=$("toast");e.textContent=m;e.classList.add("show");setTimeout(()=>e.classList.remove("show"),2400)}
+function copyText(x){navigator.clipboard.writeText(x).then(()=>toast(t("copied"))).catch(()=>{const a=document.createElement("textarea");a.value=x;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove();toast(t("copied"))})}
+const rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+function takePrivateIP(c){
+  const list=RANGES[c];let ip,tries=0;
+  do{ip=list[Math.floor(Math.random()*list.length)]+"."+rnd(1,254);tries++}while(recent[c].includes(ip)&&tries<30);
+  recent[c].push(ip);if(recent[c].length>RECENT_MAX)recent[c].shift();return ip}
+function updatePoolStatus(){$("pool").textContent=t("unlimitedPool")}
+function gbText(gb){return gb==="unlimited"?t("unlimited"):gb+" GB"}
+function renderMeta(){
+  const c=$("country").value,d=$("days").value,gb=$("gb").value,u=$("users").value;
+  $("meta").innerHTML=`<span class="badge">${t(c)}</span><span class="badge">${d} ${t("days")}</span><span class="badge">${gbText(gb)}</span><span class="badge">${u} ${t("users")}</span>`}
+function applyTranslations(){
+  document.querySelectorAll("[data-i]").forEach(e=>e.textContent=t(e.dataset.i));
+  document.querySelectorAll("[data-io]").forEach(e=>e.textContent=t(e.dataset.io));
+  document.title=lang==="fa"?"سجاد شکن | SAJAD SHEKAN":"SAJAD SHEKAN | سجاد شکن";document.documentElement.lang=lang;document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+  $("langBtn").textContent=lang==="fa"?"EN":"FA";
+  buildLib();renderCfg();updatePoolStatus();
+  if($("res").classList.contains("show"))renderMeta()}
+function renderGames(){
+  $("games").innerHTML="";
+  GAMES.forEach(g=>{const b=document.createElement("button");b.className="g"+(g===game?" on":"");b.dataset.sym=g.sym;
+    b.style.setProperty("--c1",g.c1);b.style.setProperty("--c2",g.c2);
+    b.innerHTML=`<b>${g.n}</b><small>${g.s}</small>`;
+    b.onclick=()=>{game=g;setAccent(g);renderGames()};
+    $("games").appendChild(b)})}
+function generateDNS(){
+  const c=$("country").value;
+  $("d1").textContent=PRIMARY;$("d2").textContent=takePrivateIP(c);
+  renderMeta();$("res").classList.add("show");updatePoolStatus();toast(t("generated"))}
+function buildLib(){
+  let n=0,h=`<h4>${t("primaryDns")}</h4><div class="chips"><span class="chip" data-ip="${PRIMARY}">${PRIMARY}</span></div>`;
+  Object.keys(RANGES).forEach(k=>{n+=RANGES[k].length;
+    h+=`<h4>${t(k)} (${RANGES[k].length})</h4><div class="chips">${RANGES[k].map(p=>`<span class="chip" data-ip="${p}.x">${p}.x</span>`).join("")}</div>`});
+  $("lib").innerHTML=h;$("cnt").textContent=n}
+$("lib").onclick=e=>{const ip=e.target.dataset&&e.target.dataset.ip;if(ip)copyText(ip)};
+function login(){
+  if(PASSWORDS.includes($("pw").value.trim())){$("login").classList.add("hidden");$("panel").classList.remove("hidden");$("err").textContent="";updatePoolStatus()}
+  else{$("err").textContent=t("wrongPass");$("pw").value=""}}
+$("loginBtn").onclick=login;$("pw").onkeydown=e=>{if(e.key==="Enter")login()};
+$("gen").onclick=generateDNS;$("re").onclick=generateDNS;
+$("country").onchange=updatePoolStatus;
+document.querySelectorAll(".cp").forEach(b=>b.onclick=()=>copyText($(b.dataset.c).textContent));
+$("all").onclick=()=>{
+  const d1=$("d1").textContent,d2=$("d2").textContent;if(d2==="—")return;
+  const days=$("days").value,gb=$("gb").value,users=$("users").value,c=$("country").value;
+  copyText(`DNS 1: ${d1}\nDNS 2: ${d2}\nCountry: ${t(c)}\nDuration: ${days} ${t("days")}\nData: ${gbText(gb)}\nUsers: ${users}`)};
+$("themeBtn").onclick=()=>{themeMode=themeMode==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",themeMode);$("themeBtn").textContent=themeMode==="dark"?"🌙":"☀️"};
+$("langBtn").onclick=()=>{lang=lang==="fa"?"en":"fa";applyTranslations()};
+$("out").onclick=()=>{$("panel").classList.add("hidden");$("login").classList.remove("hidden");$("pw").value="";$("res").classList.remove("show");cfgSel=-1;renderCfg()};
+
+const CFGS=[{"ep": "8.6.112.148:891", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = qCaN5k47oJiQOzdY3mw+OcyQWqcjsuJ192Fz49r0zVo=\nAddress = 172.16.0.2/32, 2606:4700:110:8092:d172:9f8c:e59b:6f3d/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.148:891"}, {"ep": "8.6.112.67:7103", "jc": 3, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = gAY7fYbV+GAn+d2MZvJMGwtIKmXdM+KhxLo1lEg20W8=\nAddress = 172.16.0.2/32, 2606:4700:110:8723:5f9e:626f:bc0a:f79c/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 3\nJmin = 1\nJmax = 3\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.67:7103"}, {"ep": "8.6.112.60:8854", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = cJOBJsbsj4k/zT6zWSK9ruD0TA1LIvToeB6sMKAo5Xw=\nAddress = 172.16.0.2/32, 2606:4700:110:87df:6358:a16:1586:fc52/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.60:8854"}, {"ep": "188.114.97.6:859", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = mF4tfOh6QZr9r2xGe+i0Gq978d2s5V9NxcttDLGNdlw=\nAddress = 172.16.0.2/32, 2606:4700:110:844b:f857:3dc6:7fb7:241e/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 188.114.97.6:859"}, {"ep": "8.6.112.135:864", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = uCAIPPuPTux/I7OZZxspkTgsOfJR9bPUQ2Tdi97+Sno=\nAddress = 172.16.0.2/32, 2606:4700:110:8779:ee26:3408:702e:96f/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.135:864"}, {"ep": "8.6.112.135:864", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = oHR0R/umcqnQ+ZerIYHmwtGRxiwOzTCmOlfk2LCMO2Y=\nAddress = 172.16.0.2/32, 2606:4700:110:8595:a98b:4dcc:e3e3:331f/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.135:864"}, {"ep": "8.6.112.120:1010", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = aL7D89DuNM2x7Swy9GUqC7xA8vyrP+0I0OeYwQ5CQVY=\nAddress = 172.16.0.2/32, 2606:4700:110:8ab7:2368:c4cc:c2b8:9a64/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.120:1010"}, {"ep": "8.6.112.176:8319", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = qBq4+YxNdPWMFbUGtwekXhD5EzKksovp4jIdEfmaH2o=\nAddress = 172.16.0.2/32, 2606:4700:110:86ce:c2ad:efff:3e4c:992d/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.176:8319"}, {"ep": "8.6.112.120:1010", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = 2A4kYgAuyFjsKLP3Kx2yPn1cZCG+sRopcmW1TrEgQ08=\nAddress = 172.16.0.2/32, 2606:4700:110:860a:d98e:c2ad:af09:aa75/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.120:1010"}, {"ep": "8.6.112.206:3854", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = SGmLI+5jHx8qw5O845WCZMPy2lglP1QFrk3kQxBlRGE=\nAddress = 172.16.0.2/32, 2606:4700:110:851a:c44b:e9ff:e896:8b77/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.206:3854"}, {"ep": "8.6.112.113:864", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = 6PA6CiGPVqdgW9xsbf46qOJ8fDP/Ure6SB7AzgsC+GE=\nAddress = 172.16.0.2/32, 2606:4700:110:846b:3192:8209:b05b:723c/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.113:864"}, {"ep": "8.6.112.132:8854", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = IOTjPh8r+Phax9Hfk2c5etnMdduY0Jxv5ynT7yvWnH8=\nAddress = 172.16.0.2/32, 2606:4700:110:80d2:5b31:f71:9774:8c22/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.132:8854"}, {"ep": "8.6.112.46:903", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = wANnMTR3OZb8zFcFQPs7B30hQyrwHYBuPCicRD9hTEQ=\nAddress = 172.16.0.2/32, 2606:4700:110:8750:1a70:d572:676:e180/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.46:903"}, {"ep": "8.6.112.113:864", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = 0PgNAP91xqHZAKGH56eDGnbbrLAV1UeEzKZWuqyuuWw=\nAddress = 172.16.0.2/32, 2606:4700:110:89ee:a5ab:aab6:b883:32e7/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.113:864"}, {"ep": "8.6.112.113:864", "jc": 3, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = OIx8xmBIRsZyU5FfJBEhoG7Z1/rYfvvJIpSGxNKn23k=\nAddress = 172.16.0.2/32, 2606:4700:110:80f0:c255:988d:3721:580e/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 3\nJmin = 1\nJmax = 3\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.113:864"}, {"ep": "8.6.112.46:903", "jc": 3, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = GJ/VKYvtV5D9G4OUL3DYUpmAFSqBf8VaKPAO+Xas9Go=\nAddress = 172.16.0.2/32, 2606:4700:110:8815:732e:57fd:85e2:ea8d/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 3\nJmin = 1\nJmax = 3\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.46:903"}, {"ep": "8.6.112.113:864", "jc": 3, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = uHPlE5pv0Xj9AdG8kVYS6A4hj2U1wlck42z6WCFIlnw=\nAddress = 172.16.0.2/32, 2606:4700:110:8047:3d1d:7b21:4610:e04b/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 3\nJmin = 1\nJmax = 3\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.113:864"}, {"ep": "8.6.112.104:878", "jc": 5, "t": "# SAJAD SHEKAN \u00b7 AmneziaWG\n[Interface]\nPrivateKey = 6NOxdye8YtAVS3fFeJJ0VgpvCzmrQ9JLE1KS+5TOIFo=\nAddress = 172.16.0.2/32, 2606:4700:110:834d:b827:8b5c:9c7:408/128\nDNS = 1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001\nMTU = 1280\nJc = 5\nJmin = 10\nJmax = 40\nS1 = 0\nS2 = 0\nH1 = 1\nH2 = 2\nH3 = 3\nH4 = 4\n\n[Peer]\nPublicKey = bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=\nAllowedIPs = 0.0.0.0/0, ::/0\nEndpoint = 8.6.112.104:878"}];
+let cfgSel=-1;
+const pad=n=>String(n+1).padStart(2,"0");
+function renderCfg(){
+  $("srv").innerHTML=CFGS.map((c,i)=>`<button class="sv${i===cfgSel?" on":""}" data-i2="${i}"><b>${t("server")} ${pad(i)}</b><span class="ipx">${c.ep.split(":")[0]}</span><span class="tg">${c.jc>=5?t("heavy"):t("light")}</span></button>`).join("")}
+$("srv").onclick=e=>{const b=e.target.closest(".sv");if(!b)return;cfgSel=+b.dataset.i2;renderCfg()};
+$("dl").onclick=()=>{
+  if(cfgSel<0){toast(t("pickFirst"));return}
+  const blob=new Blob([CFGS[cfgSel].t+"\n"],{type:"text/plain"}),a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);a.download="SAJAD-SHEKAN-"+pad(cfgSel)+".conf";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),2000);toast(t("dlStarted"))};
+$("cpcfg").onclick=()=>{if(cfgSel<0){toast(t("pickFirst"));return}copyText(CFGS[cfgSel].t)};
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));
+  $("tab-dns").classList.toggle("hidden",b.dataset.tab!=="dns");
+  $("tab-cfg").classList.toggle("hidden",b.dataset.tab!=="cfg");
+  $("tab-sup").classList.toggle("hidden",b.dataset.tab!=="sup")});
+$("supcopy").onclick=()=>copyText("09367495875");
+renderGames();setAccent(game);applyTranslations();
+</script>
+</body>
+</html>
